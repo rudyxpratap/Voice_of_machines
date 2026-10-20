@@ -1,0 +1,1916 @@
+{
+  "missions": [
+    {
+      "id": "apollo11",
+      "name": "Apollo 11",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Apollo",
+      "site": {
+        "name": "Mare Tranquillitatis (Sea of Tranquility)",
+        "lat": 0.6875,
+        "lng": 23.4333,
+        "description": "Southwestern edge of Mare Tranquillitatis"
+      },
+      "dates": {
+        "launch": "1969-07-16T13:32:00Z",
+        "landing": "1969-07-20T20:17:40Z",
+        "lastContact": "1969-07-24T16:50:35Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 8,
+        "surfaceHours": 21.6,
+        "evaHours": 2.53,
+        "operationalDays": 8,
+        "abandonedDays": null
+      },
+      "status": "completed",
+      "outcome": "success",
+      "statusDetail": "Crew returned safely. Descent stage, flag, PSEP, LRRR, and miscellaneous equipment remain on the lunar surface at Tranquility Base.",
+      "crew": [
+        {
+          "name": "Neil A. Armstrong",
+          "role": "Commander",
+          "image": null
+        },
+        {
+          "name": "Edwin E. Aldrin Jr.",
+          "role": "Lunar Module Pilot",
+          "image": null
+        },
+        {
+          "name": "Michael Collins",
+          "role": "Command Module Pilot",
+          "image": null
+        }
+      ],
+      "assets": [
+        {
+          "id": "a11-descent",
+          "name": "Eagle Descent Stage",
+          "type": "descent-stage",
+          "massKg": 2034,
+          "lat": 0.6875,
+          "lng": 23.4333,
+          "status": "intact",
+          "description": "Lower half of Lunar Module 'Eagle'. Landing gear, engine bell, and structural framework remain at Tranquility Base. LRO imagery confirms intact condition as of 2012."
+        },
+        {
+          "id": "a11-flag",
+          "name": "U.S. Flag",
+          "type": "flag",
+          "massKg": 0.45,
+          "lat": 0.6875,
+          "lng": 23.4333,
+          "status": "likely-fallen",
+          "description": "Planted ~8 meters from the LM. Buzz Aldrin reported seeing it fall over from ascent engine exhaust. LRO images inconclusive but shadow absent."
+        },
+        {
+          "id": "a11-psep",
+          "name": "Passive Seismic Experiment Package (PSEP)",
+          "type": "science-instrument",
+          "massKg": 21,
+          "lat": 0.6734,
+          "lng": 23.4731,
+          "status": "non-functional",
+          "description": "Solar-powered seismometer. Operated for 21 days after deployment before failing. Detected vibrations from astronaut movements and LM ascent."
+        },
+        {
+          "id": "a11-lrrr",
+          "name": "Lunar Laser Ranging Retroreflector (LRRR)",
+          "type": "science-instrument",
+          "massKg": 23,
+          "lat": 0.6734,
+          "lng": 23.4731,
+          "status": "still-functional",
+          "description": "100-element fused silica corner-cube reflector array. Still operational — laser pulses from Earth are bounced off it to measure Earth-Moon distance to centimeter precision. Over 55 years of continuous passive operation."
+        },
+        {
+          "id": "a11-plss",
+          "name": "Portable Life Support Systems (×2)",
+          "type": "discarded-equipment",
+          "massKg": 26,
+          "lat": 0.6875,
+          "lng": 23.4333,
+          "status": "discarded",
+          "description": "PLSS backpacks discarded on the surface before ascent to save weight. Also discarded: overshoes, urine collection assemblies, armrests, and other items totaling ~100 items."
+        },
+        {
+          "id": "a11-camera",
+          "name": "Hasselblad Camera (Lunar Surface)",
+          "type": "discarded-equipment",
+          "massKg": 1.5,
+          "lat": 0.6875,
+          "lng": 23.4333,
+          "status": "discarded",
+          "description": "One of two Hasselblad 500 EL Data Cameras left on the lunar surface. Film magazines were returned; camera bodies remain."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1969",
+          "title": "Launch",
+          "assetUrl": "/Cover_page.jpg",
+          "depth": 10,
+          "date": "1969-07-16",
+          "description": "Saturn V lifts off from LC-39A, Kennedy Space Center, at 9:32 AM EDT."
+        },
+        {
+          "year": "1969",
+          "title": "Trans-Lunar Coast",
+          "assetUrl": "/Page1.jpg",
+          "depth": 20,
+          "date": "1969-07-16",
+          "description": "After TLI burn, Apollo 11 coasts toward the Moon for three days."
+        },
+        {
+          "year": "1969",
+          "title": "Lunar Orbit",
+          "assetUrl": "/Page3.jpg",
+          "depth": 30,
+          "date": "1969-07-19",
+          "description": "LOI burn inserts Apollo 11 into lunar orbit at ~110 km altitude."
+        },
+        {
+          "year": "1969",
+          "title": "Lunar Landing",
+          "assetUrl": "/Page4.jpg",
+          "depth": 40,
+          "date": "1969-07-20",
+          "description": "Eagle descends and lands at Tranquility Base. 'The Eagle has landed.'"
+        },
+        {
+          "year": "1969",
+          "title": "Moonwalk",
+          "assetUrl": "/Page5.jpg",
+          "depth": 50,
+          "date": "1969-07-20",
+          "description": "Armstrong and Aldrin perform a 2h 31m EVA, deploy PSEP and LRRR, collect 21.5 kg of samples."
+        },
+        {
+          "year": "1969",
+          "title": "Reentry",
+          "assetUrl": "/bg_img2.webp",
+          "depth": 60,
+          "date": "1969-07-24",
+          "description": "Columbia reenters Earth's atmosphere at 36,194 ft/s."
+        },
+        {
+          "year": "1969",
+          "title": "Splashdown",
+          "assetUrl": "/ghibli.mp4",
+          "depth": 70,
+          "date": "1969-07-24",
+          "description": "Splashdown in the Pacific Ocean, 1,440 km SW of Hawaii. USS Hornet recovery."
+        }
+      ],
+      "imagery": {
+        "hero": "/apollo-mission.mp4",
+        "thumbnail": "/Cover_page.jpg",
+        "lroBeforeAfter": null,
+        "model3d": "/apollo-module.glb"
+      },
+      "sources": [
+        "https://www.nasa.gov/mission_pages/apollo/apollo-11.html",
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059C",
+        "https://www.lpi.usra.edu/lunar/missions/apollo/apollo_11/"
+      ]
+    },
+    {
+      "id": "voyager1",
+      "name": "Voyager 1",
+      "agency": "NASA",
+      "body": "Interstellar",
+      "program": "Voyager",
+      "site": {
+        "name": "Interstellar Space",
+        "lat": null,
+        "lng": null,
+        "description": "Beyond the heliopause, ~24 billion km from Earth"
+      },
+      "dates": {
+        "launch": "1977-09-05T12:56:00Z",
+        "landing": null,
+        "lastContact": "2026-10-01T00:00:00Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 17943,
+        "surfaceHours": null,
+        "evaHours": null,
+        "operationalDays": 17943,
+        "abandonedDays": 0
+      },
+      "status": "active",
+      "outcome": "ongoing",
+      "statusDetail": "Still transmitting telemetry data via Deep Space Network. RTG power declining; instruments being shut down progressively. Expected signal loss ~2025-2030.",
+      "crew": [],
+      "assets": [],
+      "timeline": [
+        {
+          "year": "1977",
+          "title": "Launch",
+          "assetUrl": "/Page2.jpg",
+          "depth": 10,
+          "date": "1977-09-05",
+          "description": "Titan IIIE/Centaur launches Voyager 1 from Cape Canaveral SLC-41."
+        },
+        {
+          "year": "1979",
+          "title": "Jupiter Encounter",
+          "assetUrl": "/Page9.jpg",
+          "depth": 20,
+          "date": "1979-03-05",
+          "description": "Closest approach to Jupiter at 348,890 km. Discovers volcanic activity on Io."
+        },
+        {
+          "year": "1980",
+          "title": "Saturn Flyby",
+          "assetUrl": "/Page10.jpg",
+          "depth": 30,
+          "date": "1980-11-12",
+          "description": "Closest approach to Saturn at 124,000 km. Detailed imaging of rings and Titan."
+        },
+        {
+          "year": "1990",
+          "title": "Pale Blue Dot",
+          "assetUrl": "/Page11.jpg",
+          "depth": 40,
+          "date": "1990-02-14",
+          "description": "At 6 billion km, Voyager 1 turns its camera back toward Earth for the iconic 'Pale Blue Dot' image."
+        },
+        {
+          "year": "2004",
+          "title": "Crossing the Termination Shock",
+          "assetUrl": "/Page6.jpg",
+          "depth": 50,
+          "date": "2004-12-17",
+          "description": "Voyager 1 crosses the termination shock at 94 AU, where the solar wind slows to subsonic speed."
+        },
+        {
+          "year": "2012",
+          "title": "Interstellar Space",
+          "assetUrl": "/bg_img.webp",
+          "depth": 60,
+          "date": "2012-08-25",
+          "description": "Voyager 1 crosses the heliopause, becoming the first human-made object to enter interstellar space."
+        },
+        {
+          "year": "2026",
+          "title": "Still Transmitting",
+          "assetUrl": "/Page8.jpg",
+          "depth": 70,
+          "date": "2026-01-01",
+          "description": "Signal takes over 22 hours to reach Earth. Only a few instruments remain powered."
+        }
+      ],
+      "imagery": {
+        "hero": null,
+        "thumbnail": "/Page2.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://voyager.jpl.nasa.gov/",
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-084A"
+      ]
+    },
+    {
+      "id": "surveyor1",
+      "name": "Surveyor 1",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Surveyor",
+      "site": {
+        "name": "Oceanus Procellarum (Ocean of Storms)",
+        "lat": -2.474,
+        "lng": -43.339,
+        "description": "Flamsteed P crater region"
+      },
+      "dates": {
+        "launch": "1966-05-30T14:41:00Z",
+        "landing": "1966-06-02T06:17:37Z",
+        "lastContact": "1967-01-07T00:00:00Z",
+        "eol": "1967-01-07"
+      },
+      "durations": {
+        "missionDays": 222,
+        "surfaceHours": 5280,
+        "evaHours": null,
+        "operationalDays": 222,
+        "abandonedDays": 21740
+      },
+      "status": "silent",
+      "outcome": "success",
+      "statusDetail": "First American spacecraft to soft-land on the Moon. Transmitted 11,237 images before contact was lost after lunar nightfall. Hardware remains at the landing site.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "s1-lander",
+          "name": "Surveyor 1 Lander",
+          "type": "lander",
+          "massKg": 294,
+          "lat": -2.474,
+          "lng": -43.339,
+          "status": "intact",
+          "description": "Three-legged spacecraft with TV camera, solar panel, and communications antenna. Confirmed intact by LRO imagery."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1966",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1966-05-30",
+          "description": "Atlas-Centaur launches Surveyor 1 from Cape Canaveral."
+        },
+        {
+          "year": "1966",
+          "title": "Soft Landing",
+          "depth": 30,
+          "date": "1966-06-02",
+          "description": "First American soft landing on the Moon in Oceanus Procellarum."
+        },
+        {
+          "year": "1966",
+          "title": "Imaging Campaign",
+          "depth": 50,
+          "date": "1966-06-14",
+          "description": "Transmitted 11,237 images of the lunar surface, proving terrain safe for Apollo landings."
+        },
+        {
+          "year": "1967",
+          "title": "Final Contact",
+          "depth": 70,
+          "date": "1967-01-07",
+          "description": "Last signal received. Spacecraft survives one lunar night but fails during the second."
+        }
+      ],
+      "imagery": {
+        "hero": "/Page1.jpg",
+        "thumbnail": "/Page1.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1966-045A"
+      ]
+    },
+    {
+      "id": "surveyor3",
+      "name": "Surveyor 3",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Surveyor",
+      "site": {
+        "name": "Oceanus Procellarum",
+        "lat": -3.015,
+        "lng": -23.422,
+        "description": "Inside a small crater, later visited by Apollo 12"
+      },
+      "dates": {
+        "launch": "1967-04-17T07:05:00Z",
+        "landing": "1967-04-20T00:04:53Z",
+        "lastContact": "1967-05-04T00:00:00Z",
+        "eol": "1967-05-04"
+      },
+      "durations": {
+        "missionDays": 17,
+        "surfaceHours": 408,
+        "evaHours": null,
+        "operationalDays": 17,
+        "abandonedDays": 21711
+      },
+      "status": "silent",
+      "outcome": "success",
+      "statusDetail": "Third in the Surveyor series. Famous for being visited by Apollo 12 crew 2.5 years later. Pete Conrad and Alan Bean removed its TV camera and scoop, returning them to Earth.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "s3-lander",
+          "name": "Surveyor 3 Lander (partial)",
+          "type": "lander",
+          "massKg": 280,
+          "lat": -3.015,
+          "lng": -23.422,
+          "status": "partial",
+          "description": "Lander body remains, but TV camera and surface sampler were removed by Apollo 12 astronauts in November 1969. Discolored by micrometeorite impacts and solar radiation."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1967",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1967-04-17",
+          "description": "Atlas-Centaur launches Surveyor 3."
+        },
+        {
+          "year": "1967",
+          "title": "Bouncy Landing",
+          "depth": 30,
+          "date": "1967-04-20",
+          "description": "Lands in Oceanus Procellarum but bounces twice due to engine not shutting off."
+        },
+        {
+          "year": "1967",
+          "title": "Surface Operations",
+          "depth": 50,
+          "date": "1967-04-23",
+          "description": "Digs small trenches with soil mechanics scoop, transmits 6,315 images."
+        },
+        {
+          "year": "1969",
+          "title": "Apollo 12 Visit",
+          "depth": 70,
+          "date": "1969-11-20",
+          "description": "Apollo 12 lands 183 meters away. Conrad and Bean photograph and retrieve parts."
+        }
+      ],
+      "imagery": {
+        "hero": "/Page3.jpg",
+        "thumbnail": "/Page3.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1967-035A"
+      ]
+    },
+    {
+      "id": "apollo12",
+      "name": "Apollo 12",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Apollo",
+      "site": {
+        "name": "Oceanus Procellarum",
+        "lat": -3.0128,
+        "lng": -23.4219,
+        "description": "Near Surveyor 3 crater"
+      },
+      "dates": {
+        "launch": "1969-11-14T16:22:00Z",
+        "landing": "1969-11-19T06:54:35Z",
+        "lastContact": "1969-11-24T20:58:24Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 10,
+        "surfaceHours": 31.5,
+        "evaHours": 7.75,
+        "operationalDays": 10,
+        "abandonedDays": null
+      },
+      "status": "completed",
+      "outcome": "success",
+      "statusDetail": "Second crewed lunar landing. Precision landing near Surveyor 3. Deployed ALSEP. Lightning struck the vehicle twice during launch.",
+      "crew": [
+        {
+          "name": "Charles 'Pete' Conrad Jr.",
+          "role": "Commander",
+          "image": null
+        },
+        {
+          "name": "Alan L. Bean",
+          "role": "Lunar Module Pilot",
+          "image": null
+        },
+        {
+          "name": "Richard F. Gordon Jr.",
+          "role": "Command Module Pilot",
+          "image": null
+        }
+      ],
+      "assets": [
+        {
+          "id": "a12-descent",
+          "name": "Intrepid Descent Stage",
+          "type": "descent-stage",
+          "massKg": 2034,
+          "lat": -3.0128,
+          "lng": -23.4219,
+          "status": "intact",
+          "description": "Descent stage of LM Intrepid, confirmed intact by LRO."
+        },
+        {
+          "id": "a12-alsep",
+          "name": "ALSEP (Apollo Lunar Surface Experiments Package)",
+          "type": "science-instrument",
+          "massKg": 132,
+          "lat": -3.0094,
+          "lng": -23.4247,
+          "status": "non-functional",
+          "description": "Full ALSEP station including magnetometer, solar wind spectrometer, suprathermal ion detector, and seismometer. Operated until Sept 30, 1977 when NASA shut down all ALSEPs."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1969",
+          "title": "Launch (Lightning Strike)",
+          "depth": 10,
+          "date": "1969-11-14",
+          "description": "Saturn V struck by lightning at 36s and 52s after launch. SCE to AUX saves the mission."
+        },
+        {
+          "year": "1969",
+          "title": "Precision Landing",
+          "depth": 30,
+          "date": "1969-11-19",
+          "description": "Lands within 183m of Surveyor 3, demonstrating precision lunar landing."
+        },
+        {
+          "year": "1969",
+          "title": "Two EVAs",
+          "depth": 50,
+          "date": "1969-11-19",
+          "description": "Deploy ALSEP, visit Surveyor 3, collect 34.3 kg of samples."
+        },
+        {
+          "year": "1969",
+          "title": "Return",
+          "depth": 70,
+          "date": "1969-11-24",
+          "description": "Splashdown in Pacific Ocean, recovered by USS Hornet."
+        }
+      ],
+      "imagery": {
+        "hero": "/Page4.jpg",
+        "thumbnail": "/Page4.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-099A"
+      ]
+    },
+    {
+      "id": "apollo14",
+      "name": "Apollo 14",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Apollo",
+      "site": {
+        "name": "Fra Mauro Formation",
+        "lat": -3.6453,
+        "lng": -17.4714,
+        "description": "Fra Mauro highlands, original target of Apollo 13"
+      },
+      "dates": {
+        "launch": "1971-01-31T21:03:02Z",
+        "landing": "1971-02-05T09:18:11Z",
+        "lastContact": "1971-02-09T21:05:00Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 9,
+        "surfaceHours": 33.5,
+        "evaHours": 9.38,
+        "operationalDays": 9,
+        "abandonedDays": null
+      },
+      "status": "completed",
+      "outcome": "success",
+      "statusDetail": "Third crewed lunar landing. Alan Shepard hit two golf balls on the Moon. Deployed ALSEP with active seismic experiment.",
+      "crew": [
+        {
+          "name": "Alan B. Shepard Jr.",
+          "role": "Commander",
+          "image": null
+        },
+        {
+          "name": "Edgar D. Mitchell",
+          "role": "Lunar Module Pilot",
+          "image": null
+        },
+        {
+          "name": "Stuart A. Roosa",
+          "role": "Command Module Pilot",
+          "image": null
+        }
+      ],
+      "assets": [
+        {
+          "id": "a14-descent",
+          "name": "Antares Descent Stage",
+          "type": "descent-stage",
+          "massKg": 2034,
+          "lat": -3.6453,
+          "lng": -17.4714,
+          "status": "intact",
+          "description": "LM Antares descent stage at Fra Mauro."
+        },
+        {
+          "id": "a14-alsep",
+          "name": "ALSEP",
+          "type": "science-instrument",
+          "massKg": 132,
+          "lat": -3.644,
+          "lng": -17.4778,
+          "status": "non-functional",
+          "description": "Active seismic experiment, suprathermal ion detector, cold cathode ion gauge, charged particle detector. Deactivated 1977."
+        },
+        {
+          "id": "a14-mets",
+          "name": "Modular Equipment Transporter (MET)",
+          "type": "discarded-equipment",
+          "massKg": 11,
+          "lat": -3.6453,
+          "lng": -17.4714,
+          "status": "discarded",
+          "description": "Two-wheeled handcart used to haul tools and samples. Left on the surface."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1971",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1971-01-31",
+          "description": "Launches from KSC after 40-minute delay."
+        },
+        {
+          "year": "1971",
+          "title": "Landing at Fra Mauro",
+          "depth": 30,
+          "date": "1971-02-05",
+          "description": "Lands at the site originally intended for the aborted Apollo 13 mission."
+        },
+        {
+          "year": "1971",
+          "title": "Two EVAs",
+          "depth": 50,
+          "date": "1971-02-05",
+          "description": "Shepard and Mitchell perform two moonwalks totaling 9h 23m. Shepard plays golf."
+        },
+        {
+          "year": "1971",
+          "title": "Return",
+          "depth": 70,
+          "date": "1971-02-09",
+          "description": "Splashdown in South Pacific, recovered by USS New Orleans."
+        }
+      ],
+      "imagery": {
+        "hero": "/Page5.jpg",
+        "thumbnail": "/Page5.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-008A"
+      ]
+    },
+    {
+      "id": "apollo15",
+      "name": "Apollo 15",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Apollo",
+      "site": {
+        "name": "Hadley-Apennine",
+        "lat": 26.1322,
+        "lng": 3.6339,
+        "description": "At the base of the Apennine Mountains, near Hadley Rille"
+      },
+      "dates": {
+        "launch": "1971-07-26T13:34:00Z",
+        "landing": "1971-07-30T22:16:29Z",
+        "lastContact": "1971-08-07T20:45:53Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 12,
+        "surfaceHours": 66.9,
+        "evaHours": 18.5,
+        "operationalDays": 12,
+        "abandonedDays": null
+      },
+      "status": "completed",
+      "outcome": "success",
+      "statusDetail": "First J-mission (extended stay). First use of the Lunar Roving Vehicle. Discovery of the Genesis Rock (anorthosite sample 15415).",
+      "crew": [
+        {
+          "name": "David R. Scott",
+          "role": "Commander",
+          "image": null
+        },
+        {
+          "name": "James B. Irwin",
+          "role": "Lunar Module Pilot",
+          "image": null
+        },
+        {
+          "name": "Alfred M. Worden",
+          "role": "Command Module Pilot",
+          "image": null
+        }
+      ],
+      "assets": [
+        {
+          "id": "a15-descent",
+          "name": "Falcon Descent Stage",
+          "type": "descent-stage",
+          "massKg": 2034,
+          "lat": 26.1322,
+          "lng": 3.6339,
+          "status": "intact",
+          "description": "LM Falcon descent stage at Hadley-Apennine."
+        },
+        {
+          "id": "a15-lrv",
+          "name": "Lunar Roving Vehicle (LRV-1)",
+          "type": "rover",
+          "massKg": 210,
+          "lat": 26.1332,
+          "lng": 3.6344,
+          "status": "intact",
+          "description": "First lunar rover. Parked 100m east of LM for TV coverage of ascent. Drove 27.8 km total. Confirmed intact by LRO."
+        },
+        {
+          "id": "a15-alsep",
+          "name": "ALSEP",
+          "type": "science-instrument",
+          "massKg": 132,
+          "lat": 26.1342,
+          "lng": 3.63,
+          "status": "non-functional",
+          "description": "Heat flow experiment, magnetometer, spectrometers. Operated until 1977."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1971",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1971-07-26",
+          "description": "First J-mission launches from KSC."
+        },
+        {
+          "year": "1971",
+          "title": "Landing at Hadley",
+          "depth": 30,
+          "date": "1971-07-30",
+          "description": "Lands at the base of the Apennine Mountains, near Hadley Rille."
+        },
+        {
+          "year": "1971",
+          "title": "Three EVAs",
+          "depth": 50,
+          "date": "1971-07-31",
+          "description": "First use of the lunar rover. Three EVAs totaling 18.5 hours."
+        },
+        {
+          "year": "1971",
+          "title": "Return",
+          "depth": 70,
+          "date": "1971-08-07",
+          "description": "Splashdown in the Pacific. First deep-space EVA during return."
+        }
+      ],
+      "imagery": {
+        "hero": "/Page6.jpg",
+        "thumbnail": "/Page6.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-063A"
+      ]
+    },
+    {
+      "id": "apollo16",
+      "name": "Apollo 16",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Apollo",
+      "site": {
+        "name": "Descartes Highlands",
+        "lat": -8.9734,
+        "lng": 15.5011,
+        "description": "Cayley Plains near Descartes crater"
+      },
+      "dates": {
+        "launch": "1972-04-16T17:54:00Z",
+        "landing": "1972-04-21T02:23:35Z",
+        "lastContact": "1972-04-27T19:45:05Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 11,
+        "surfaceHours": 71.1,
+        "evaHours": 20.23,
+        "operationalDays": 11,
+        "abandonedDays": null
+      },
+      "status": "completed",
+      "outcome": "success",
+      "statusDetail": "Fifth crewed lunar landing. Explored the lunar highlands. John Young drove the LRV at a record speed of 18 km/h.",
+      "crew": [
+        {
+          "name": "John W. Young",
+          "role": "Commander",
+          "image": null
+        },
+        {
+          "name": "Charles M. Duke Jr.",
+          "role": "Lunar Module Pilot",
+          "image": null
+        },
+        {
+          "name": "Thomas K. Mattingly II",
+          "role": "Command Module Pilot",
+          "image": null
+        }
+      ],
+      "assets": [
+        {
+          "id": "a16-descent",
+          "name": "Orion Descent Stage",
+          "type": "descent-stage",
+          "massKg": 2034,
+          "lat": -8.9734,
+          "lng": 15.5011,
+          "status": "intact",
+          "description": "LM Orion descent stage at Descartes."
+        },
+        {
+          "id": "a16-lrv",
+          "name": "Lunar Roving Vehicle (LRV-2)",
+          "type": "rover",
+          "massKg": 210,
+          "lat": -8.9726,
+          "lng": 15.5018,
+          "status": "intact",
+          "description": "Second lunar rover. Drove 26.7 km total over three EVAs."
+        },
+        {
+          "id": "a16-alsep",
+          "name": "ALSEP",
+          "type": "science-instrument",
+          "massKg": 132,
+          "lat": -8.9757,
+          "lng": 15.4986,
+          "status": "non-functional",
+          "description": "Passive seismometer, magnetometer, heat flow experiment (cable damaged). Operated until 1977."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1972-04-16",
+          "description": "Launches from KSC on Saturn V SA-511."
+        },
+        {
+          "year": "1972",
+          "title": "Landing at Descartes",
+          "depth": 30,
+          "date": "1972-04-21",
+          "description": "Lands in the Descartes Highlands to study lunar highland geology."
+        },
+        {
+          "year": "1972",
+          "title": "Three EVAs",
+          "depth": 50,
+          "date": "1972-04-21",
+          "description": "Young and Duke perform three EVAs totaling 20h 14m using the rover."
+        },
+        {
+          "year": "1972",
+          "title": "Return",
+          "depth": 70,
+          "date": "1972-04-27",
+          "description": "Splashdown in Pacific, recovered by USS Ticonderoga."
+        }
+      ],
+      "imagery": {
+        "hero": "/Page8.jpg",
+        "thumbnail": "/Page8.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1972-031A"
+      ]
+    },
+    {
+      "id": "apollo17",
+      "name": "Apollo 17",
+      "agency": "NASA",
+      "body": "Moon",
+      "program": "Apollo",
+      "site": {
+        "name": "Taurus-Littrow Valley",
+        "lat": 20.1911,
+        "lng": 30.7723,
+        "description": "Valley between massifs on the southeastern rim of Mare Serenitatis"
+      },
+      "dates": {
+        "launch": "1972-12-07T05:33:00Z",
+        "landing": "1972-12-11T19:54:57Z",
+        "lastContact": "1972-12-19T19:24:59Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 12,
+        "surfaceHours": 74.9,
+        "evaHours": 22.07,
+        "operationalDays": 12,
+        "abandonedDays": null
+      },
+      "status": "completed",
+      "outcome": "success",
+      "statusDetail": "Final Apollo lunar mission. Only night launch. Harrison Schmitt was the only scientist (geologist) to walk on the Moon. Record-setting EVA and sample collection.",
+      "crew": [
+        {
+          "name": "Eugene A. Cernan",
+          "role": "Commander",
+          "image": null
+        },
+        {
+          "name": "Harrison H. Schmitt",
+          "role": "Lunar Module Pilot",
+          "image": null
+        },
+        {
+          "name": "Ronald E. Evans",
+          "role": "Command Module Pilot",
+          "image": null
+        }
+      ],
+      "assets": [
+        {
+          "id": "a17-descent",
+          "name": "Challenger Descent Stage",
+          "type": "descent-stage",
+          "massKg": 2034,
+          "lat": 20.1911,
+          "lng": 30.7723,
+          "status": "intact",
+          "description": "LM Challenger descent stage at Taurus-Littrow."
+        },
+        {
+          "id": "a17-lrv",
+          "name": "Lunar Roving Vehicle (LRV-3)",
+          "type": "rover",
+          "massKg": 210,
+          "lat": 20.1919,
+          "lng": 30.773,
+          "status": "intact",
+          "description": "Third and final lunar rover. Drove 35.7 km — the longest total distance. TV camera captured Challenger ascent."
+        },
+        {
+          "id": "a17-alsep",
+          "name": "ALSEP",
+          "type": "science-instrument",
+          "massKg": 132,
+          "lat": 20.19,
+          "lng": 30.765,
+          "status": "non-functional",
+          "description": "Gravimeter, seismic profiling, atmospheric composition, ejecta measurements. Operated until 1977."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1972",
+          "title": "Night Launch",
+          "depth": 10,
+          "date": "1972-12-07",
+          "description": "Only nighttime Saturn V launch. Spectacular viewing from the Florida coast."
+        },
+        {
+          "year": "1972",
+          "title": "Landing at Taurus-Littrow",
+          "depth": 30,
+          "date": "1972-12-11",
+          "description": "Lands in the Taurus-Littrow valley between towering massifs."
+        },
+        {
+          "year": "1972",
+          "title": "Three EVAs",
+          "depth": 50,
+          "date": "1972-12-11",
+          "description": "Record 22 hours of EVA. Discovery of orange soil (volcanic glass beads). 110.5 kg of samples."
+        },
+        {
+          "year": "1972",
+          "title": "Last Humans on the Moon",
+          "depth": 70,
+          "date": "1972-12-19",
+          "description": "Cernan is the last human to walk on the Moon. Splashdown, recovered by USS Ticonderoga."
+        }
+      ],
+      "imagery": {
+        "hero": "/Page10.jpg",
+        "thumbnail": "/Page10.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1972-096A"
+      ]
+    },
+    {
+      "id": "viking1",
+      "name": "Viking 1",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Viking",
+      "site": {
+        "name": "Chryse Planitia (Plains of Gold)",
+        "lat": 22.697,
+        "lng": -49.97,
+        "description": "Western Chryse Planitia"
+      },
+      "dates": {
+        "launch": "1975-08-20T21:22:00Z",
+        "landing": "1976-07-20T11:53:06Z",
+        "lastContact": "1982-11-11T00:00:00Z",
+        "eol": "1982-11-11"
+      },
+      "durations": {
+        "missionDays": 2307,
+        "surfaceHours": 55296,
+        "evaHours": null,
+        "operationalDays": 2307,
+        "abandonedDays": 16068
+      },
+      "status": "silent",
+      "outcome": "success",
+      "statusDetail": "First successful Mars lander. Operated for over 6 years on the Martian surface. Conducted biology experiments looking for signs of life — results remain debated. Lost contact after a faulty software update erased antenna pointing data.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "v1-lander",
+          "name": "Viking 1 Lander",
+          "type": "lander",
+          "massKg": 572,
+          "lat": 22.697,
+          "lng": -49.97,
+          "status": "intact",
+          "description": "Three-legged lander with biology experiments, gas chromatograph mass spectrometer, seismometer, cameras, and weather station. Operated 6+ years. Silenced by a bad command in 1982."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1975",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1975-08-20",
+          "description": "Titan IIIE/Centaur launches Viking 1 from Cape Canaveral."
+        },
+        {
+          "year": "1976",
+          "title": "Mars Landing",
+          "depth": 25,
+          "date": "1976-07-20",
+          "description": "First successful Mars landing (7th anniversary of Apollo 11). Transmits first surface images."
+        },
+        {
+          "year": "1976",
+          "title": "Biology Experiments",
+          "depth": 40,
+          "date": "1976-07-28",
+          "description": "Labeled Release experiment shows positive results for metabolism. Debate over biological vs. chemical explanation continues."
+        },
+        {
+          "year": "1978",
+          "title": "Extended Mission",
+          "depth": 55,
+          "date": "1978-02-01",
+          "description": "Continues daily weather monitoring and imaging. Outlasts its 90-day primary mission by years."
+        },
+        {
+          "year": "1982",
+          "title": "Final Contact",
+          "depth": 70,
+          "date": "1982-11-11",
+          "description": "A faulty antenna-pointing software upload destroys the ability to communicate. All contact lost."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA00563.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA00563.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-075C"
+      ]
+    },
+    {
+      "id": "viking2",
+      "name": "Viking 2",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Viking",
+      "site": {
+        "name": "Utopia Planitia",
+        "lat": 48.269,
+        "lng": -134.01,
+        "description": "Utopia Planitia, 6,460 km from Viking 1"
+      },
+      "dates": {
+        "launch": "1975-09-09T18:39:00Z",
+        "landing": "1976-09-03T22:37:50Z",
+        "lastContact": "1980-04-11T00:00:00Z",
+        "eol": "1980-04-11"
+      },
+      "durations": {
+        "missionDays": 1316,
+        "surfaceHours": 31584,
+        "evaHours": null,
+        "operationalDays": 1316,
+        "abandonedDays": 16968
+      },
+      "status": "silent",
+      "outcome": "success",
+      "statusDetail": "Second Mars lander. Operated for nearly 4 years. Shut down after battery failure. First detection of water frost on Mars surface.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "v2-lander",
+          "name": "Viking 2 Lander",
+          "type": "lander",
+          "massKg": 572,
+          "lat": 48.269,
+          "lng": -134.01,
+          "status": "intact",
+          "description": "Identical design to Viking 1 lander. Photographed water frost on Martian rocks. Battery failure ended operations in April 1980."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1975",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1975-09-09",
+          "description": "Titan IIIE/Centaur launches Viking 2."
+        },
+        {
+          "year": "1976",
+          "title": "Mars Landing",
+          "depth": 30,
+          "date": "1976-09-03",
+          "description": "Lands in Utopia Planitia. One leg resting on a rock gives the lander a slight tilt."
+        },
+        {
+          "year": "1977",
+          "title": "Water Frost Discovery",
+          "depth": 50,
+          "date": "1977-05-18",
+          "description": "Photographs thin layer of water frost on Martian rocks — first direct observation."
+        },
+        {
+          "year": "1980",
+          "title": "Shutdown",
+          "depth": 70,
+          "date": "1980-04-11",
+          "description": "Battery failure ends all operations. Lander goes silent."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA00572.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA00572.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-083C"
+      ]
+    },
+    {
+      "id": "pathfinder",
+      "name": "Mars Pathfinder / Sojourner",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Discovery",
+      "site": {
+        "name": "Ares Vallis",
+        "lat": 19.33,
+        "lng": -33.55,
+        "description": "Ancient flood channel outflow plain"
+      },
+      "dates": {
+        "launch": "1996-12-04T06:58:07Z",
+        "landing": "1997-07-04T16:56:55Z",
+        "lastContact": "1997-09-27T00:00:00Z",
+        "eol": "1997-09-27"
+      },
+      "durations": {
+        "missionDays": 83,
+        "surfaceHours": 1992,
+        "evaHours": null,
+        "operationalDays": 83,
+        "abandonedDays": 10618
+      },
+      "status": "silent",
+      "outcome": "success",
+      "statusDetail": "Demonstrated low-cost Mars landing with airbag system. Deployed Sojourner — the first Mars rover. Lost contact after battery/thermal failure. Both lander and rover remain at Ares Vallis.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "pf-lander",
+          "name": "Carl Sagan Memorial Station (Pathfinder Lander)",
+          "type": "lander",
+          "massKg": 264,
+          "lat": 19.33,
+          "lng": -33.55,
+          "status": "intact",
+          "description": "Renamed Carl Sagan Memorial Station. Tetrahedral lander with petals, camera mast, and weather station."
+        },
+        {
+          "id": "pf-sojourner",
+          "name": "Sojourner Rover",
+          "type": "rover",
+          "massKg": 10.6,
+          "lat": 19.33,
+          "lng": -33.55,
+          "status": "intact",
+          "description": "First Mars rover. Size of a microwave oven. Drove ~100 meters total, analyzed rocks with APXS instrument."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1996",
+          "title": "Launch",
+          "depth": 10,
+          "date": "1996-12-04",
+          "description": "Delta II launches Pathfinder on a 7-month trajectory to Mars."
+        },
+        {
+          "year": "1997",
+          "title": "Airbag Landing",
+          "depth": 30,
+          "date": "1997-07-04",
+          "description": "Lands on July 4th using airbag bounce system. First Mars landing in 21 years."
+        },
+        {
+          "year": "1997",
+          "title": "Sojourner Deploys",
+          "depth": 50,
+          "date": "1997-07-06",
+          "description": "Sojourner rolls off the lander ramp. First rover on Mars drives to 'Barnacle Bill' rock."
+        },
+        {
+          "year": "1997",
+          "title": "Signal Lost",
+          "depth": 70,
+          "date": "1997-09-27",
+          "description": "Last successful communication. Battery can't survive cold Martian nights."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA01120.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA01120.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/mars-exploration/missions/pathfinder/"
+      ]
+    },
+    {
+      "id": "spirit",
+      "name": "Spirit (MER-A)",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Mars Exploration Rover",
+      "site": {
+        "name": "Gusev Crater",
+        "lat": -14.572,
+        "lng": 175.478,
+        "description": "Inside Gusev Crater, near Columbia Hills"
+      },
+      "dates": {
+        "launch": "2003-06-10T17:58:47Z",
+        "landing": "2004-01-04T04:35:00Z",
+        "lastContact": "2010-03-22T00:00:00Z",
+        "eol": "2011-05-25"
+      },
+      "durations": {
+        "missionDays": 2269,
+        "surfaceHours": 54456,
+        "evaHours": null,
+        "operationalDays": 2269,
+        "abandonedDays": 5690
+      },
+      "status": "silent",
+      "outcome": "exceeded",
+      "statusDetail": "Designed for 90 sols, operated for 2,269 sols (6+ years). Became stuck in soft soil at Troy in May 2009. Operated as a stationary observatory until loss of contact in March 2010.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "spirit-rover",
+          "name": "Spirit Rover",
+          "type": "rover",
+          "massKg": 185,
+          "lat": -14.572,
+          "lng": 175.478,
+          "status": "stuck-silent",
+          "description": "Embedded in sulfate-rich soil at 'Troy'. Tilted orientation likely prevented solar panels from generating sufficient power through winter. Drove 7.73 km total."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "2003",
+          "title": "Launch",
+          "depth": 10,
+          "date": "2003-06-10",
+          "description": "Delta II launches Spirit (MER-A) toward Mars."
+        },
+        {
+          "year": "2004",
+          "title": "Airbag Landing",
+          "depth": 20,
+          "date": "2004-01-04",
+          "description": "Bounces to a landing in Gusev Crater using airbag system."
+        },
+        {
+          "year": "2004",
+          "title": "Columbia Hills",
+          "depth": 35,
+          "date": "2004-06-16",
+          "description": "Reaches Columbia Hills after 3.2 km drive. Finds evidence of past water."
+        },
+        {
+          "year": "2006",
+          "title": "Right Wheel Failure",
+          "depth": 45,
+          "date": "2006-03-13",
+          "description": "Right front wheel stops working. Spirit drives backwards, dragging the wheel — which accidentally uncovers silica deposits."
+        },
+        {
+          "year": "2009",
+          "title": "Stuck at Troy",
+          "depth": 60,
+          "date": "2009-05-01",
+          "description": "Becomes permanently embedded in soft sulfate-rich soil. NASA attempts extraction for months."
+        },
+        {
+          "year": "2010",
+          "title": "Last Signal",
+          "depth": 70,
+          "date": "2010-03-22",
+          "description": "Final communication received. Likely froze to death during Martian winter."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA05566.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA05566.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/mer/mission/rover-status/spirit/"
+      ]
+    },
+    {
+      "id": "opportunity",
+      "name": "Opportunity (MER-B)",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Mars Exploration Rover",
+      "site": {
+        "name": "Meridiani Planum",
+        "lat": -1.948,
+        "lng": -5.527,
+        "description": "Eagle crater, later traversed to Endeavour crater"
+      },
+      "dates": {
+        "launch": "2003-07-08T03:18:15Z",
+        "landing": "2004-01-25T04:54:00Z",
+        "lastContact": "2018-06-10T00:00:00Z",
+        "eol": "2019-02-13"
+      },
+      "durations": {
+        "missionDays": 5352,
+        "surfaceHours": 128448,
+        "evaHours": null,
+        "operationalDays": 5352,
+        "abandonedDays": 3069
+      },
+      "status": "silent",
+      "outcome": "exceeded",
+      "statusDetail": "Designed for 90 sols, operated for 5,352 sols (nearly 15 years). Holds the off-Earth driving record at 45.16 km. Silenced by the 2018 global dust storm that blocked solar power.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "oppy-rover",
+          "name": "Opportunity Rover",
+          "type": "rover",
+          "massKg": 185,
+          "lat": -2.0519,
+          "lng": -5.5266,
+          "status": "silent",
+          "description": "Last known position near Perseverance Valley on the rim of Endeavour Crater. Covered in dust from the 2018 global storm. Drove 45.16 km — farthest of any off-Earth wheeled vehicle."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "2003",
+          "title": "Launch",
+          "depth": 10,
+          "date": "2003-07-08",
+          "description": "Delta II launches Opportunity (MER-B) three weeks after Spirit."
+        },
+        {
+          "year": "2004",
+          "title": "Hole-in-One Landing",
+          "depth": 20,
+          "date": "2004-01-25",
+          "description": "Lands inside Eagle Crater — a 22-meter wide 'hole-in-one'. Immediately finds hematite spherules ('blueberries')."
+        },
+        {
+          "year": "2004",
+          "title": "Evidence of Water",
+          "depth": 30,
+          "date": "2004-03-02",
+          "description": "NASA announces Meridiani Planum was once soaked with water. Crossbedding in rocks indicates flowing water."
+        },
+        {
+          "year": "2011",
+          "title": "Endeavour Crater",
+          "depth": 45,
+          "date": "2011-08-09",
+          "description": "Arrives at 22-km-wide Endeavour Crater after a 3-year, 21 km drive."
+        },
+        {
+          "year": "2015",
+          "title": "Marathon Runner",
+          "depth": 55,
+          "date": "2015-03-24",
+          "description": "Completes a marathon distance (42.195 km) — first on another planet."
+        },
+        {
+          "year": "2018",
+          "title": "Global Dust Storm",
+          "depth": 65,
+          "date": "2018-06-10",
+          "description": "Planet-encircling dust storm blocks 99% of sunlight. Opportunity enters hibernation."
+        },
+        {
+          "year": "2019",
+          "title": "Mission Declared Complete",
+          "depth": 70,
+          "date": "2019-02-13",
+          "description": "After 1,000+ recovery attempts, NASA declares Opportunity's mission complete. 'My battery is low and it's getting dark.'"
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA18079.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA18079.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/mer/mission/rover-status/opportunity/"
+      ]
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Scout",
+      "site": {
+        "name": "Green Valley, Vastitas Borealis",
+        "lat": 68.219,
+        "lng": -125.752,
+        "description": "Northern arctic plains"
+      },
+      "dates": {
+        "launch": "2007-08-04T09:26:34Z",
+        "landing": "2008-05-25T23:53:44Z",
+        "lastContact": "2008-11-02T00:00:00Z",
+        "eol": "2008-11-10"
+      },
+      "durations": {
+        "missionDays": 161,
+        "surfaceHours": 3864,
+        "evaHours": null,
+        "operationalDays": 161,
+        "abandonedDays": 6564
+      },
+      "status": "silent",
+      "outcome": "success",
+      "statusDetail": "First confirmation of water ice on Mars by direct sample analysis. Operated 152 sols (vs. 90-sol primary mission). Destroyed by CO₂ ice accumulation during polar winter.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "phoenix-lander",
+          "name": "Phoenix Lander",
+          "type": "lander",
+          "massKg": 350,
+          "lat": 68.219,
+          "lng": -125.752,
+          "status": "destroyed",
+          "description": "Solar-powered lander in Mars arctic. Confirmed water ice in soil trenches. Solar panels collapsed under the weight of CO₂ ice during winter. MRO imagery confirms severe damage."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "2007",
+          "title": "Launch",
+          "depth": 10,
+          "date": "2007-08-04",
+          "description": "Delta II launches Phoenix toward Mars north pole."
+        },
+        {
+          "year": "2008",
+          "title": "Powered Landing",
+          "depth": 30,
+          "date": "2008-05-25",
+          "description": "First successful powered (rocket) landing on Mars since Viking. Touches down in arctic plains."
+        },
+        {
+          "year": "2008",
+          "title": "Water Ice Confirmed",
+          "depth": 50,
+          "date": "2008-06-19",
+          "description": "White material in trench sublimates — definitively proving water ice exists just below the surface."
+        },
+        {
+          "year": "2008",
+          "title": "Polar Winter Death",
+          "depth": 70,
+          "date": "2008-11-02",
+          "description": "Insufficient sunlight as polar winter descends. Last signal received. CO₂ ice crushes the solar panels."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA10710.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA10710.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/phoenix/"
+      ]
+    },
+    {
+      "id": "insight",
+      "name": "InSight",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Discovery",
+      "site": {
+        "name": "Elysium Planitia",
+        "lat": 4.502,
+        "lng": 135.623,
+        "description": "Flat equatorial plains of Elysium"
+      },
+      "dates": {
+        "launch": "2018-05-05T11:05:00Z",
+        "landing": "2018-11-26T19:52:59Z",
+        "lastContact": "2022-12-15T00:00:00Z",
+        "eol": "2022-12-21"
+      },
+      "durations": {
+        "missionDays": 1445,
+        "surfaceHours": 34680,
+        "evaHours": null,
+        "operationalDays": 1445,
+        "abandonedDays": 1404
+      },
+      "status": "silent",
+      "outcome": "success",
+      "statusDetail": "First mission to study Mars interior. Detected 1,319 marsquakes. Heat probe 'Mole' failed to burrow sufficiently. Dust accumulation on solar panels gradually reduced power. Declared dead Dec 2022.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "insight-lander",
+          "name": "InSight Lander",
+          "type": "lander",
+          "massKg": 358,
+          "lat": 4.502,
+          "lng": 135.623,
+          "status": "silent",
+          "description": "Three-legged lander with SEIS seismometer, HP³ heat probe (partially deployed), and RISE radio experiment. Solar panels covered in thick dust."
+        },
+        {
+          "id": "insight-seis",
+          "name": "SEIS Seismometer",
+          "type": "science-instrument",
+          "massKg": 29.5,
+          "lat": 4.502,
+          "lng": 135.623,
+          "status": "non-functional",
+          "description": "French-built ultra-sensitive seismometer deployed on the surface under a wind shield. Detected over 1,300 marsquakes including magnitude 5 events."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "2018",
+          "title": "Launch",
+          "depth": 10,
+          "date": "2018-05-05",
+          "description": "Atlas V launches InSight from Vandenberg — first interplanetary launch from California."
+        },
+        {
+          "year": "2018",
+          "title": "Landing",
+          "depth": 25,
+          "date": "2018-11-26",
+          "description": "Lands in Elysium Planitia. 'Touchdown confirmed!' celebrated at JPL."
+        },
+        {
+          "year": "2019",
+          "title": "First Marsquake",
+          "depth": 40,
+          "date": "2019-04-06",
+          "description": "SEIS detects the first confirmed marsquake — a faint seismic signal from the planet's interior."
+        },
+        {
+          "year": "2020",
+          "title": "Mole Failure",
+          "depth": 50,
+          "date": "2021-01-14",
+          "description": "HP³ heat probe fails to penetrate Martian soil despite 2 years of attempts. Formally abandoned."
+        },
+        {
+          "year": "2022",
+          "title": "Largest Marsquake",
+          "depth": 60,
+          "date": "2022-05-04",
+          "description": "Detects a magnitude 5 marsquake — the largest ever recorded on another planet."
+        },
+        {
+          "year": "2022",
+          "title": "Power Loss",
+          "depth": 70,
+          "date": "2022-12-15",
+          "description": "Dust-covered solar panels can no longer generate enough power. Last signal received. Mission ends."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA23204.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA23204.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/insight/"
+      ]
+    },
+    {
+      "id": "ingenuity",
+      "name": "Ingenuity",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Mars 2020",
+      "site": {
+        "name": "Jezero Crater",
+        "lat": 18.4447,
+        "lng": 77.4508,
+        "description": "Deployed from Perseverance in Jezero Crater"
+      },
+      "dates": {
+        "launch": "2020-07-30T11:50:00Z",
+        "landing": "2021-02-18T20:55:00Z",
+        "lastContact": "2024-01-18T00:00:00Z",
+        "eol": "2024-01-25"
+      },
+      "durations": {
+        "missionDays": 1013,
+        "surfaceHours": 24312,
+        "evaHours": null,
+        "operationalDays": 1013,
+        "abandonedDays": 1000
+      },
+      "status": "grounded",
+      "outcome": "exceeded",
+      "statusDetail": "First powered, controlled flight on another planet. Originally planned for 5 flights in 30 days — completed 72 flights over nearly 3 years. Rotor blade damaged on Flight 72, permanently grounded.",
+      "crew": [],
+      "assets": [
+        {
+          "id": "ingenuity-helo",
+          "name": "Ingenuity Helicopter",
+          "type": "rotorcraft",
+          "massKg": 1.8,
+          "lat": 18.4447,
+          "lng": 77.4508,
+          "status": "grounded-damaged",
+          "description": "Solar-powered coaxial helicopter. 72 flights, 128.8 minutes of flight time, 17 km total distance. One or more rotor blades damaged on landing from Flight 72."
+        }
+      ],
+      "timeline": [
+        {
+          "year": "2021",
+          "title": "Deployed on Mars",
+          "depth": 10,
+          "date": "2021-04-04",
+          "description": "Dropped from Perseverance's belly onto the Martian surface at 'Wright Brothers Field'."
+        },
+        {
+          "year": "2021",
+          "title": "First Flight",
+          "depth": 25,
+          "date": "2021-04-19",
+          "description": "First powered, controlled flight on another planet. Hovers at 3m for 39.1 seconds."
+        },
+        {
+          "year": "2021",
+          "title": "Transition to Ops Demo",
+          "depth": 40,
+          "date": "2021-05-23",
+          "description": "After 5 successful tech demo flights, NASA extends mission to operations demonstration."
+        },
+        {
+          "year": "2023",
+          "title": "Flight 50",
+          "depth": 55,
+          "date": "2023-04-13",
+          "description": "Completes its 50th flight. Scouts terrain for Perseverance and sets altitude/speed records."
+        },
+        {
+          "year": "2024",
+          "title": "Final Flight (72)",
+          "depth": 70,
+          "date": "2024-01-18",
+          "description": "During Flight 72, rotor blade contacts surface on landing. Ingenuity permanently grounded but still communicating."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA24647.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA24647.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/technology/helicopter/"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity (MSL)",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Mars Science Laboratory",
+      "site": {
+        "name": "Gale Crater / Aeolis Mons (Mt. Sharp)",
+        "lat": -4.589,
+        "lng": 137.442,
+        "description": "Floor of Gale Crater, ascending Mount Sharp"
+      },
+      "dates": {
+        "launch": "2011-11-26T15:02:00Z",
+        "landing": "2012-08-06T05:17:57Z",
+        "lastContact": "2026-10-15T00:00:00Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 5188,
+        "surfaceHours": 124512,
+        "evaHours": null,
+        "operationalDays": 5188,
+        "abandonedDays": 0
+      },
+      "status": "active",
+      "outcome": "ongoing",
+      "statusDetail": "Still operational after 14+ years. Nuclear-powered (RTG) so not dependent on solar panels. Climbing Mount Sharp, studying layers of geological history. Wheels showing significant wear.",
+      "crew": [],
+      "assets": [],
+      "timeline": [
+        {
+          "year": "2011",
+          "title": "Launch",
+          "depth": 10,
+          "date": "2011-11-26",
+          "description": "Atlas V launches MSL from Cape Canaveral on 8-month cruise to Mars."
+        },
+        {
+          "year": "2012",
+          "title": "Sky Crane Landing",
+          "depth": 20,
+          "date": "2012-08-06",
+          "description": "Revolutionary sky crane system lowers Curiosity to the floor of Gale Crater. '7 minutes of terror.'"
+        },
+        {
+          "year": "2013",
+          "title": "Habitable Environment",
+          "depth": 35,
+          "date": "2013-03-12",
+          "description": "Drills into rock and confirms Gale Crater once had conditions suitable for microbial life."
+        },
+        {
+          "year": "2014",
+          "title": "Reaches Mount Sharp",
+          "depth": 45,
+          "date": "2014-09-11",
+          "description": "Arrives at the base of Aeolis Mons (Mount Sharp) after 2 years of driving."
+        },
+        {
+          "year": "2019",
+          "title": "Clay-Bearing Unit",
+          "depth": 55,
+          "date": "2019-04-06",
+          "description": "Enters clay-rich terrain on Mount Sharp, finding the highest concentration of clay minerals yet detected on Mars."
+        },
+        {
+          "year": "2026",
+          "title": "Still Climbing",
+          "depth": 70,
+          "date": "2026-01-01",
+          "description": "Continues ascending Mount Sharp. Over 32 km driven. Wheels worn but functional. RTG power slowly declining."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA16239.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA16239.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/msl/"
+      ]
+    },
+    {
+      "id": "perseverance",
+      "name": "Perseverance",
+      "agency": "NASA",
+      "body": "Mars",
+      "program": "Mars 2020",
+      "site": {
+        "name": "Jezero Crater",
+        "lat": 18.4447,
+        "lng": 77.4508,
+        "description": "Ancient river delta in Jezero Crater"
+      },
+      "dates": {
+        "launch": "2020-07-30T11:50:00Z",
+        "landing": "2021-02-18T20:55:00Z",
+        "lastContact": "2026-10-15T00:00:00Z",
+        "eol": null
+      },
+      "durations": {
+        "missionDays": 2069,
+        "surfaceHours": 49656,
+        "evaHours": null,
+        "operationalDays": 2069,
+        "abandonedDays": 0
+      },
+      "status": "active",
+      "outcome": "ongoing",
+      "statusDetail": "Nuclear-powered rover caching rock samples for future Mars Sample Return mission. Has collected and sealed dozens of sample tubes. Exploring ancient river delta in Jezero Crater.",
+      "crew": [],
+      "assets": [],
+      "timeline": [
+        {
+          "year": "2020",
+          "title": "Launch",
+          "depth": 10,
+          "date": "2020-07-30",
+          "description": "Atlas V launches Mars 2020 mission carrying Perseverance and Ingenuity."
+        },
+        {
+          "year": "2021",
+          "title": "Sky Crane Landing",
+          "depth": 20,
+          "date": "2021-02-18",
+          "description": "Lands in Jezero Crater using sky crane. First rover landing filmed by onboard cameras."
+        },
+        {
+          "year": "2021",
+          "title": "First Audio from Mars",
+          "depth": 30,
+          "date": "2021-02-22",
+          "description": "SuperCam microphone captures first audio recordings from Mars surface."
+        },
+        {
+          "year": "2022",
+          "title": "Delta Campaign",
+          "depth": 45,
+          "date": "2022-04-16",
+          "description": "Begins exploring the ancient river delta — the primary science target in Jezero."
+        },
+        {
+          "year": "2023",
+          "title": "Sample Depot",
+          "depth": 55,
+          "date": "2023-01-29",
+          "description": "Completes construction of backup sample depot at Three Forks — 10 tubes on the surface."
+        },
+        {
+          "year": "2026",
+          "title": "Extended Mission",
+          "depth": 70,
+          "date": "2026-01-01",
+          "description": "Continues exploring beyond the delta rim. Over 30 sealed sample tubes cached for Mars Sample Return."
+        }
+      ],
+      "imagery": {
+        "hero": "https://photojournal.jpl.nasa.gov/jpeg/PIA24487.jpg",
+        "thumbnail": "https://photojournal.jpl.nasa.gov/jpeg/PIA24487.jpg",
+        "lroBeforeAfter": null,
+        "model3d": null
+      },
+      "sources": [
+        "https://mars.nasa.gov/mars2020/"
+      ]
+    }
+  ]
+}
