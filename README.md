@@ -1,0 +1,2 @@
+# Voice_of_machines
+# Voices of Machines: Mission Afterlife Atlas *Abandoned but not forgotten.*  An educational, interactive web experience that documents the legacy of space exploration hardware. Using a custom Z-axis chronological slider and geospatial mapping, this atlas tracks the operational outcomes and final resting places of landers, rovers, and orbiters across the Moon and Mars.  **Tech Stack:** React, Vite, Tailwind CSS v4, Framer Motion, and Leaflet.js.
