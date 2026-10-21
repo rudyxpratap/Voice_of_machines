@@ -366,13 +366,21 @@ export default function AtlasMap({ body = "Moon", onBodyChange }) {
                         </p>
                       )}
 
-                      <div className="mt-3 border-t border-slate-800/80 pt-2">
+                      <div className="mt-3 flex items-center justify-between border-t border-slate-800/80 pt-2">
                         <a
                           href={`#/mission/${m.id}`}
                           className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-wider text-amber-400 hover:text-amber-300"
                         >
-                          Open Mission Dossier →
+                          Dossier →
                         </a>
+                        {m.id === "apollo11" && (
+                          <a
+                            href="#/apollo#telemetry"
+                            className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-wider text-cyan-400 hover:text-cyan-300"
+                          >
+                            3D Telemetry →
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -452,13 +460,24 @@ export default function AtlasMap({ body = "Moon", onBodyChange }) {
               </div>
             </div>
 
-            <a
-              href={`#/mission/${selectedMission.id}`}
-              className="mt-3 flex items-center justify-center gap-1.5 rounded-none border border-amber-500/80 bg-amber-500/20 py-1.5 font-mono text-[10px] uppercase tracking-wider text-amber-300 transition-colors hover:bg-amber-500 hover:text-slate-950"
-            >
-              <span>Explore Complete Dossier</span>
-              <ExternalLink size={11} />
-            </a>
+            <div className="mt-3 flex gap-2">
+              <a
+                href={`#/mission/${selectedMission.id}`}
+                className="flex-1 flex items-center justify-center gap-1.5 rounded-none border border-amber-500/80 bg-amber-500/20 py-1.5 font-mono text-[10px] uppercase tracking-wider text-amber-300 transition-colors hover:bg-amber-500 hover:text-slate-950"
+              >
+                <span>Dossier</span>
+                <ExternalLink size={11} />
+              </a>
+              {selectedMission.id === "apollo11" && (
+                <a
+                  href="#/apollo#telemetry"
+                  className="flex-1 flex items-center justify-center gap-1.5 rounded-none border border-cyan-500/80 bg-cyan-500/20 py-1.5 font-mono text-[10px] uppercase tracking-wider text-cyan-300 transition-colors hover:bg-cyan-500 hover:text-slate-950"
+                >
+                  <span>3D Telemetry</span>
+                  <ExternalLink size={11} />
+                </a>
+              )}
+            </div>
           </div>
         )}
 

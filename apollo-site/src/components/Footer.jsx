@@ -27,7 +27,7 @@ export default function Footer() {
       label: "Archives",
       href: "#archives",
       items: [
-        { label: "Telemetry Logs", href: "#telemetry" },
+        { label: "Telemetry Logs", href: "#/apollo#telemetry" },
         { label: "Historical Footage", href: "#archives" },
         { label: "Photo Gallery", href: "#top" },
       ],

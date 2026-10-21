@@ -11,20 +11,21 @@ import "./App.css";
 
 function parseHash() {
   const hash = window.location.hash || "#/";
-  const segments = hash
-    .replace(/^#\/?/, "")
+  const clean = hash.replace(/^#\/?/, "");
+  const segments = clean
     .split("/")
     .filter(Boolean);
 
-  const first = (segments[0] || "").toLowerCase();
+  const first = (segments[0] || "").split("#")[0].toLowerCase();
+  const second = (segments[1] || "").split("#")[0].toLowerCase();
 
   if (!first || first === "") return { page: "home" };
-  if (first === "apollo") return { page: "apollo" };
+  if (first === "apollo" || first === "telemetry") return { page: "apollo" };
   if (first === "voyager") return { page: "voyager" };
   if (first === "atlas") return { page: "atlas" };
   if (first === "about") return { page: "about" };
-  if (first === "mission" && segments[1]) {
-    return { page: "mission", id: segments[1].toLowerCase() };
+  if (first === "mission" && second) {
+    return { page: "mission", id: second };
   }
 
   return { page: "home" };
@@ -34,12 +35,29 @@ function useHashRoute() {
   const [route, setRoute] = useState(() => parseHash());
 
   useEffect(() => {
-    const onHashChange = () => {
+    const handleNavigation = () => {
       setRoute(parseHash());
-      window.scrollTo(0, 0);
+      if (window.location.hash.toLowerCase().includes("telemetry")) {
+        setTimeout(() => {
+          const el = document.getElementById("telemetry");
+          if (el) el.scrollIntoView({ behavior: "smooth" });
+        }, 150);
+      } else {
+        window.scrollTo(0, 0);
+      }
     };
-    window.addEventListener("hashchange", onHashChange);
-    return () => window.removeEventListener("hashchange", onHashChange);
+
+    window.addEventListener("hashchange", handleNavigation);
+
+    // Initial check if opened with telemetry in hash
+    if (window.location.hash.toLowerCase().includes("telemetry")) {
+      setTimeout(() => {
+        const el = document.getElementById("telemetry");
+        if (el) el.scrollIntoView({ behavior: "smooth" });
+      }, 300);
+    }
+
+    return () => window.removeEventListener("hashchange", handleNavigation);
   }, []);
 
   return route;

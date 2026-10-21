@@ -173,6 +173,7 @@ function Apollo11DetailView({ mission, initialMode = "dossier" }) {
           <MissionStatsBanner />
           <CrewHoverRoster />
           <ComponentBreakdown />
+          <LunarModuleTelemetry />
           <LROComparisonSlider />
           <HardwareOutcome mission={mission} />
 

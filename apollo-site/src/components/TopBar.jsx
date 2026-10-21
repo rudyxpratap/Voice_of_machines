@@ -1,10 +1,11 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Moon, Globe, Map, Home, Info, Radio } from "lucide-react";
+import { Menu, X, Moon, Globe, Map, Home, Info, Radio, Activity } from "lucide-react";
 
 const NAV_LINKS = [
   { label: "Home", href: "#/", icon: Home },
   { label: "Atlas", href: "#/atlas", icon: Map },
+  { label: "Telemetry", href: "#/apollo#telemetry", icon: Activity },
   { label: "About", href: "#/about", icon: Info },
 ];
 
@@ -63,7 +64,9 @@ export default function TopBar({ body = "Moon", onBodyChange }) {
         <ul className="hidden items-center gap-1 md:flex">
           {NAV_LINKS.map((link) => {
             const isActive =
-              link.href === "#/"
+              link.label === "Telemetry"
+                ? currentHash.includes("apollo") || currentHash.includes("telemetry")
+                : link.href === "#/"
                 ? currentHash === "#/" || currentHash === "#"
                 : currentHash.startsWith(link.href);
             return (

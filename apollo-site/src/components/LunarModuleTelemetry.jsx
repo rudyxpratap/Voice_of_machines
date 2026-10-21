@@ -1,6 +1,6 @@
 import React, { Suspense, useState, useCallback, useEffect, useRef } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { OrbitControls, Environment, useGLTF, ContactShadows, Center } from "@react-three/drei";
+import { OrbitControls, Environment, useGLTF, ContactShadows, Center, Html } from "@react-three/drei";
 
 
 const TELEMETRY_HEIGHT = "h-[500px]";
@@ -75,7 +75,7 @@ export default function LunarModuleTelemetry() {
               gl={{ antialias: true, alpha: true }}
               className="touch-none"
             >
-              <Suspense fallback={<ModelLoader />}>
+              <Suspense fallback={<ThreeLoader />}>
                 <ambientLight intensity={2} />
                 <directionalLight
                   position={[10, 10, 10]}
@@ -222,36 +222,23 @@ function TelemetryControls({ autoRotate, onToggle }) {
   );
 }
 
-function ModelLoader() {
+function ThreeLoader() {
+  const meshRef = useRef();
+  useFrame((_, delta) => {
+    if (meshRef.current) {
+      meshRef.current.rotation.y += delta * 1.5;
+      meshRef.current.rotation.x += delta * 0.8;
+    }
+  });
   return (
-    <div className="flex h-full w-full items-center justify-center bg-lunar/40">
-      <div className="flex flex-col items-center gap-3">
-        <svg
-          className="h-8 w-8 animate-spin text-gold"
-          viewBox="0 0 24 24"
-          fill="none"
-        >
-          <circle
-            className="opacity-25"
-            cx="12"
-            cy="12"
-            r="10"
-            stroke="currentColor"
-            strokeWidth="4"
-          />
-          <path
-            className="opacity-75"
-            fill="currentColor"
-            d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
-          />
-        </svg>
-        <span className="text-xs uppercase tracking-[0.3em] text-gray-400">
-          Loading lunar module model…
-        </span>
-      </div>
-    </div>
+    <mesh ref={meshRef}>
+      <octahedronGeometry args={[0.5]} />
+      <meshStandardMaterial color="#d4af37" wireframe emissive="#d4af37" emissiveIntensity={0.3} />
+    </mesh>
   );
 }
+
+useGLTF.preload("/apollo-module.glb");
 
 function LunarModule({ autoRotate, onPointHover, onPointClick }) {
   const { scene } = useGLTF("/apollo-module.glb");
